@@ -2,15 +2,18 @@
 *::before,
 *::after {
   box-sizing: border-box;
+  margin: 0; 
+  padding: 0;
 }
 
 body {
-  margin: 0; 
-  padding: 0;
-  font-family: "Arial", sans-serif;
-  
+ font-family: 'Montserrat',sans-serif;
+ font-weight: 500;
+  color: #585858;
 }
-
+ul,ol{
+  list-style: none;
+}
 img {
   max-width: 100%;
   height: auto;
@@ -18,9 +21,7 @@ img {
 
 a {
   text-decoration: none;
-}
-h1,h2,h3,h4{
-  margin: 0;
+  color :#585858
 }
 
 .visually-hidden {

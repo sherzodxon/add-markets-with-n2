@@ -1,0 +1,52 @@
+.header {
+    padding: 40px 0;
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    &__nav {
+        display: flex;
+        align-items: center;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+    }
+
+    &__item {
+        margin-right: 32px;
+    }
+
+    &__item-link,
+    &__item-button,
+    &__phone {
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0%;
+
+    }
+    &__item--active{
+        color: #F68738;
+    }
+    &__call {
+        margin-right: 32px;
+        color: #54AFDD;
+        border: 2px solid #83BCDC;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        padding: 8px 24px;
+        border-radius: 10px;
+    }
+    &__item-button{
+        position: relative;
+        
+    }
+    &__button-icon{
+        margin-left: 4px;
+    }
+}

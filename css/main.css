@@ -308,16 +308,46 @@ template {
   display: none;
 }
 
+/* montserrat-500 - cyrillic_latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../../fonts/montserrat-v31-cyrillic_latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-600 - cyrillic_latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../../fonts/montserrat-v31-cyrillic_latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* montserrat-700 - cyrillic_latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../../fonts/montserrat-v31-cyrillic_latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
 *,
 *::before,
 *::after {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  font-family: "Arial", sans-serif;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: #585858;
+}
+
+ul, ol {
+  list-style: none;
 }
 
 img {
@@ -327,16 +357,12 @@ img {
 
 a {
   text-decoration: none;
-}
-
-h1, h2, h3, h4 {
-  margin: 0;
+  color: #585858;
 }
 
 .visually-hidden {
   clip: rect(0 0 0 0);
-  -webkit-clip-path: inset(50%);
-          clip-path: inset(50%);
+  clip-path: inset(50%);
   height: 1px;
   overflow: hidden;
   position: absolute;
@@ -346,7 +372,51 @@ h1, h2, h3, h4 {
 
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1205px;
   margin: 0 auto;
   padding: 0 10px;
+}
+
+.header {
+  padding: 40px 0;
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+}
+.header__item {
+  margin-right: 32px;
+}
+.header__item-link, .header__item-button, .header__phone {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0%;
+}
+.header__item--active {
+  color: #F68738;
+}
+.header__call {
+  margin-right: 32px;
+  color: #54AFDD;
+  border: 2px solid #83BCDC;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 8px 24px;
+  border-radius: 10px;
+}
+.header__item-button {
+  position: relative;
+}
+.header__button-icon {
+  margin-left: 4px;
 }/*# sourceMappingURL=main.css.map */
