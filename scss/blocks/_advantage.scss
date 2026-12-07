@@ -1,0 +1,251 @@
+.advantage {
+    &__svg {
+        margin-left: 45%;
+        margin-top: 140px;
+        margin-bottom: 24px;
+    }
+
+    &__box {
+        justify-content: center;
+    }
+
+    &__title {
+        color: #2F6797;
+        font-family: 'Montserrat';
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 50px;
+        text-align: center;
+        max-width: 693px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 72px;
+    }
+
+    &__container {
+        max-width: 1700px;
+        justify-content: center;
+    }
+
+    &__element-first {
+        width: 69px;
+        height: 69px;
+        border-radius: 50%;
+        border: none;
+        background-size: cover;
+        background-color: #fff;
+        margin-right: 50px;
+    }
+
+    &__element-second {
+        width: 69px;
+        height: 69px;
+        border-radius: 50%;
+        border: none;
+        background-color: #fff;
+        margin-left: 50px;
+    }
+
+    &__box {
+        display: flex;
+        align-items: center;
+    }
+
+
+    &__link {
+        margin-left: 47%;
+    }
+}
+
+@media only screen and (max-width:1450px) {
+    .advantage {
+        &__png {
+            width: 1000px;
+        }
+    }
+}
+
+@media only screen and (max-width:1220px) {
+    .advantage {
+        &__png {
+            width: 800px;
+        }
+    }
+}
+
+@media only screen and (max-width:1030px) {
+    .advantage {
+        &__png {
+            width: 700px;
+        }
+    }
+}
+
+@media only screen and (max-width:915px) {
+    .advantage {
+        &__png {
+            width: 600px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+
+        &__box-element--second {
+            width: 50px;
+        }
+
+        &__box-element--first {
+            width: 50px;
+        }
+        &__link{
+            width: 50px;
+        }
+    }
+}
+@media only screen and (max-width:720px) {
+    .advantage {
+        &__png {
+            width: 500px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        &__title{
+            font-size: 20px;
+            line-height: 30px;
+        }
+
+        &__box-element--second {
+            width: 50px;
+        }
+
+        &__box-element--first {
+            width: 50px;
+        }
+        &__link{
+            width: 50px;
+        }
+        &__svg{
+            width: 70px;
+        }
+    }
+}
+@media only screen and (max-width:610px) {
+    .advantage {
+        &__png {
+            width: 400px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        &__title{
+            font-size: 20px;
+            line-height: 30px;
+            margin-left: 30px;
+            margin-right: 30px;
+        }
+
+        &__box-element--second {
+            width: 50px;
+        }
+
+        &__box-element--first {
+            width: 50px;
+        }
+        &__link{
+            width: 50px;
+        }
+        &__svg{
+            width: 70px;
+        }
+    }
+}
+@media only screen and (max-width:515px) {
+    .advantage {
+        &__png {
+            width: 350px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        &__title{
+            font-size: 20px;
+            line-height: 30px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+
+        &__box-element--second {
+            width: 50px;
+        }
+
+        &__box-element--first {
+            width: 50px;
+        }
+        &__link{
+            width: 50px;
+        }
+        &__svg{
+            width: 70px;
+        }
+    }
+    
+}
+@media only screen and (max-width:460px) {
+    .advantage {
+        &__png {
+            width: 300px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        &__title{
+            font-size: 20px;
+            line-height: 30px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+
+        &__box-element--second {
+            width: 40px;
+        }
+
+        &__box-element--first {
+            width: 40px;
+        }
+        &__link{
+            width: 45px;
+        }
+        &__svg{
+            width: 50px;
+        }
+    }
+}
+@media only screen and (max-width:385px) {
+    .advantage {
+        &__png {
+            width: 270px;
+            margin-left: 10px;
+            margin-right: 10px;
+        }
+        &__title{
+            font-size: 20px;
+            line-height: 30px;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-bottom: 20px;
+        }
+
+        &__box-element--second {
+            width: 40px;
+        }
+
+        &__box-element--first {
+            width: 40px;
+        }
+        &__link{
+            width: 45px;
+        }
+        &__svg{
+            width: 50px;
+            margin-top: 50px;
+        }
+    }
+}
