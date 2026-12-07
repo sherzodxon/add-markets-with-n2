@@ -1,0 +1,59 @@
+.marketplaces-wave {
+    width: 100%;
+
+    .wave-container {
+        width: 100%;
+        line-height: 0;
+        margin-bottom: -2px;
+
+        svg {
+            display: block;
+            width: 100%;
+            height: 115px;
+
+            .wave-top {
+                fill: #f0f8fd;
+            }
+
+            .wave-mid {
+                fill: #dcf0fb;
+            }
+
+            .wave-front {
+                fill: #369cd8;
+            }
+        }
+    }
+
+    .logos-wrapper {
+        background-color: #369cd8;
+        padding: 5px 20px 30px;
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .logos-list {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+
+            li {
+                display: flex;
+                align-items: center;
+
+                svg {
+                    display: block;
+                    width: auto;
+                    fill: rgba(255, 255, 255, 0.85);
+                }
+            }
+        }
+    }
+}

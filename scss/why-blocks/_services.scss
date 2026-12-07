@@ -1,0 +1,247 @@
+.services-section {
+    padding: 60px 20px 80px;
+    font-family: sans-serif;
+    background-color: #ffffff;
+    overflow-x: hidden;
+
+    .container {
+        max-width: 1140px;
+        margin: 0 auto;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 50px;
+
+        .dots-decor {
+            margin-bottom: 10px;
+
+            svg {
+                fill: #f38020;
+            }
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin: 0;
+        }
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+
+    .service-card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 24px 25px;
+        box-shadow: 0 10px 35px rgba(0, 0, 0, 0.06);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-info {
+            flex: 1;
+
+            .price {
+                display: flex;
+                align-items: flex-start;
+                color: #34495e;
+                line-height: 1;
+
+                .prefix {
+                    font-size: 13px;
+                    font-weight: 600;
+                    margin-right: 5px;
+                    align-self: flex-end;
+                    padding-bottom: 3px;
+                    text-transform: lowercase;
+                }
+
+                .amount {
+                    font-size: 28px;
+                    font-weight: 700;
+                    letter-spacing: -0.5px;
+                }
+
+                .currency {
+                    font-size: 13px;
+                    font-weight: 700;
+                    margin-left: 2px;
+                    margin-top: 1px;
+                }
+            }
+
+            .divider {
+                width: 100%;
+                height: 1px;
+                background-color: #f3d5bd;
+                margin: 10px 0 12px;
+            }
+
+            .title {
+                font-size: 13px;
+                line-height: 1.4;
+                color: #555555;
+                margin: 0;
+            }
+        }
+
+        .card-icon {
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+
+    .action-wrapper {
+        grid-column: 1 / -1;
+        text-align: center;
+        margin-top: 25px;
+
+        .cta-button {
+            background: linear-gradient(180deg, #ff9636 0%, #f3791c 100%);
+            color: #ffffff;
+            border: none;
+            border-radius: 14px;
+            padding: 20px 55px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(243, 128, 32, 0.3);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+            &:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 14px 30px rgba(243, 128, 32, 0.4);
+            }
+        }
+    }
+}
+
+@media (max-width: 992px) {
+    .services-section {
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px 30px;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            &:nth-child(3),
+            &:nth-child(4),
+            &:nth-child(7),
+            &:nth-child(8) {
+                transform: translateX(35px);
+            }
+
+            &:nth-child(1),
+            &:nth-child(2),
+            &:nth-child(5),
+            &:nth-child(6),
+            &:nth-child(9) {
+                transform: translateX(-15px);
+            }
+        }
+
+        .action-wrapper {
+            grid-column: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0;
+
+            .cta-button {
+                width: 100%;
+                padding: 22px 20px;
+                font-size: 12px;
+            }
+        }
+    }
+}
+
+@media (max-width: 650px) {
+    .services-section {
+        padding: 40px 15px 60px;
+
+        .section-header {
+            margin-bottom: 30px;
+
+            h2 {
+                font-size: 24px;
+            }
+        }
+
+        .services-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+            max-width: 100%;
+        }
+
+        .service-card {
+            padding: 20px;
+            border-radius: 10px;
+
+            &:nth-child(n) {
+                transform: none;
+            }
+
+            .card-info {
+                .price {
+                    .prefix {
+                        font-size: 14px;
+                    }
+
+                    .amount {
+                        font-size: 32px;
+                    }
+
+                    .currency {
+                        font-size: 14px;
+                    }
+                }
+
+                .divider {
+                    max-width: 150px;
+                    margin: 12px 0;
+                }
+
+                .title {
+                    font-size: 13px;
+                    max-width: 165px;
+                }
+            }
+
+            .card-icon svg {
+                width: 85px;
+                height: 85px;
+            }
+        }
+
+        .action-wrapper {
+            margin-top: 10px;
+
+            .cta-button {
+                width: 100%;
+                padding: 20px 15px;
+                border-radius: 10px;
+                font-size: 13px;
+            }
+        }
+    }
+}
