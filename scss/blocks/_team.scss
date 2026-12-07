@@ -1,0 +1,254 @@
+.team {
+    &__title {
+        font-family: 'Montserrat';
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 50px;
+        text-align: center;
+        color: #2F6797;
+        &::after{
+            background: url(../../img/team__after.svg) center center;
+            display: inline-block;
+            width: 94px;
+            height: 36px;
+        }
+    }
+    &__svg{
+        margin-left: 48%;
+        margin-bottom: 24px;
+        margin-top: 50px;
+    }
+    &__element{
+        background-color: #EEF8FF;
+        display: inline-block;
+        width: 136px;
+        height: 136px;
+        border-radius: 50%;
+        margin-left: 50px;
+    }
+    &__list{
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1201px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 80px;
+    }
+    &__item-title{
+        text-align: center;
+        margin-top: 13px;
+    }
+    &__item-text{
+        text-align: center;
+    }
+    &__item-two{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-three{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-four{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-six{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-seven{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-eight{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-ten{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-eleven{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-twelov{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-fourteen{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-fiveteen{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-sixteen{
+        margin-left: 72px;
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-one{
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-five{
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-nine{
+        justify-content: center;
+        margin-top: 50px;
+    }
+    &__item-thirteen{
+        justify-content: center;
+        margin-top: 50px;
+    }
+}
+@media only screen and (max-width:1220px){
+    .team__list{
+        margin-left: auto;
+        margin-right: auto;
+        justify-content: center;
+    }
+    .team__item-vareble:first-child{
+        margin-left: 100px;
+    }
+}
+@media only screen and (max-width:1170px){
+    .team__item-four{
+        margin-right: 72px;
+        margin-left: 0px;
+    }
+    .team__item-three{
+        margin-right: 72px;
+    }
+    .team__item-five{
+        margin-left: 36px;
+        margin-right: 36px;
+    }
+    .team__item-eight{
+        margin-right: 72px;
+    }
+    .team__item-thirteen{
+        margin-left: 72px;
+    }
+    .team__item-sixteen{
+        margin-left: 0px;
+    }
+}
+@media only screen and (max-width:935px){
+    .team__item-six{
+        margin-left: 36px;
+        margin-right: 72px;
+    }
+    .team__item-ten{
+        margin-left: 72px;
+        margin-right: 70px;
+    }
+    .team__item-eight{
+        margin-left: 72px;
+        margin-right: 72px;
+    }
+    .team__item-fiveteen{
+        margin-right: 72px;
+    }
+    .team__item-nine{
+        margin-left: 36px;
+    }
+    .team__item-eleven{
+        margin-left: 70px;
+    }
+    .team__item-twelov{
+        margin-left: 36px;
+        margin-right: 36px;
+    }
+}
+@media only screen and (max-width:935px){
+    .team__item-one{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-two{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-three{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-four{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-five{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-six{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-seven{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-eight{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-nine{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-ten{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-eleven{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-twelve{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-thirteen{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-fourteen{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-fiveteen{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__item-sixteen{
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+    .team__svg{
+        margin-left: 45%;
+    }
+}
+@media only screen and (max-width:575px){
+    .team__item{
+        nav-left: 36px;
+        margin-right: 36px;
+    }
+}
