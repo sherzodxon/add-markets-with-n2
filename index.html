@@ -13,13 +13,25 @@
     <hero class="hero">
         <header class="header">
             <div class="container header__container">
+                <button id="mail-toggle" class="header__round-button header__mail" aria-label="Контакты">
+                    <svg class="header__icon-open" width="18" height="14" viewBox="0 0 18 14" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1" y="1" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M1.5 2L9 8L16.5 2" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                    <svg class="header__icon-close" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1L11 11M11 1L1 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                </button>
                 <a href="index.html" class="logo">
                     <img src="img/logo.png" width="131" height="35" alt="logo" class="logo__img">
                 </a>
-                <nav class="header__nav">
+                <nav id="nav" class="header__nav">
                     <ul class="header__list">
                         <li class="header__item">
-                            <a href="index.html" id="marketplace" class="header__item-link header__item--active">Маркетплейсы</a>
+                            <a href="index.html" id="marketplace"
+                                class="header__item-link header__item--active">Маркетплейсы</a>
                         </li>
                         <li class="header__item">
                             <button id="content" class="header__item-button ">Контент<svg class="header__button-icon"
@@ -30,7 +42,7 @@
                                         fill="currentColor" />
                                 </svg>
                             </button>
-                            <div class="header__item-element">
+                            <div id="content-item" class="header__item-element">
                                 <div class="header__content">
                                     <a href="index.html" class="header__content-link">Фото 360</a>
                                     <a href="index.html" class="header__content-link">Фото на невидимом манекене</a>
@@ -46,20 +58,64 @@
                             </div>
                         </li>
                         <li class="header__item">
-                            <a href="index.html" class="header__item-button">Дизайн<svg class="header__button-icon"
+                            <a href="index.html" class="header__item-link">Дизайн</a>
+                        </li>
+                        <li class="header__item header__item--contact">
+                            <button id="contact" class="header__item-button">Контакты<svg class="header__button-icon"
                                     width="9" height="7" viewBox="0 0 9 7" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
                                         d="M4.95842 5.72063C4.55812 6.24064 3.77391 6.24064 3.37361 5.72063L0.209238 1.60999C-0.296959 0.952426 0.171804 7.99525e-08 1.00164 1.52499e-07L7.33039 7.05776e-07C8.16023 7.78323e-07 8.62899 0.952426 8.12279 1.61L4.95842 5.72063Z"
-                                        fill="currentColor" /></a>
-                        </li>
-                        <li class="header__item">
-                            <a href="index.html" class="header__item-link">Контакты</a>
+                                        fill="currentColor" /></button>
+                            <div id="contact-item" class="header__item-element">
+                                <div class="header__content">
+                                    <a href="support@addmarkets.ru"
+                                        class="header__content-link">support@addmarkets.ru</a>
+                                    <a href="+7 (499) 460 55 61" class="header__content-link">+7 (499) 460 55 61</a>
+                                </div>
+                            </div>
                         </li>
                     </ul>
-                    <a href="+7 (499) 344 60 91" class="header__call">ОБРАТНЫЙ ЗВОНОК</a>
+                    <button class="header__call js-modal-open">ОБРАТНЫЙ ЗВОНОК</button>
                     <a href="+7 (499) 344 60 91" class="header__phone">+7 (499) 344 30 91</a>
                 </nav>
+                <button id="burger" class="header__round-button header__burger" aria-label="Меню">
+                    <svg class="header__icon-open" width="16" height="12" viewBox="0 0 16 12" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1H15M1 6H15M1 11H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <svg class="header__icon-close" width="12" height="12" viewBox="0 0 12 12" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 1L11 11M11 1L1 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                </button>
+                <div id="mobile-contacts" class="header__contacts">
+                    <h3 class="header__contacts-title">Наши контакты</h3>
+                    <a href="tel:+74994605561" class="header__contacts-link">+7 (499) 460 55 61</a>
+                    <a href="mailto:support@addmarkets.ru" class="header__contacts-link">support@addmarkets.ru</a>
+                    <p class="header__contacts-text">Также Вы можете оставить заявку и наш оператор свяжется с вами
+                        в ближайшее время</p>
+                    <button class="header__call header__contacts-call js-modal-open">ОБРАТНЫЙ ЗВОНОК</button>
+                </div>
+            </div>
+            <div class="modal" id="repeated-call-modal">
+                <form class="modal__body" id="modal-form">
+                    <img src="img/call-repeater.png" width="322" height="336" class="modal__img" alt="Обратный звонок">
+                    <h3 class="modal__title">Обратный звонок</h3>
+                    <p class="modal__text">Оставьте свой контактный номер телефона и оператор
+                        AddMarkets свяжется с Вами в ближайшее время</p>
+                    <input type="text" name="name" placeholder="Имя*" class="modal__input" required>
+                    <input type="tel" name="phone" placeholder="Телефон*" class="modal__input" required>
+                    <button type="submit" class="modal__button" disabled>ОСТАВИТЬ ЗАЯВКУ</button>
+                    <label class="modal__agree">
+                        <input type="checkbox" class="modal__checkbox" checked required>
+                        С <a href="index.html" class="modal__agree-link">Политикой конфиденциальности</a> ознакомлен
+                    </label>
+                </form>
+                <div class="modal__body modal__success">
+                    <img src="img/thanks.png" width="300" height="300" class="modal__img" alt="Заявка отправлена">
+                    <p class="modal__success-text">В ближайшее время с Вами свяжется специалист AddMarkets</p>
+                </div>
             </div>
         </header>
     </hero>

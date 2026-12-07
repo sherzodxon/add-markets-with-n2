@@ -19,7 +19,7 @@
 
     &__item {
         margin-right: 32px;
-         position: relative;
+        position: relative;
     }
 
     &__item-link,
@@ -56,20 +56,18 @@
     display: none;
     position: absolute;
     min-width: 323px;
-    top: 13px;
+    top: 53px;
     left: calc(50% - 160px);
     border-radius: 12px;
     z-index: 6;
-    background:url(../../img/content.png) no-repeat center center;
-    background-size: contain;
-  
+    box-shadow: 0px 0px 10px 0px #A7A7A740;
 }
 
 .header__content {
     display: flex;
     flex-direction: column;
-   padding: 25px 23px;
-   padding-top: 50px;
+    padding: 25px 23px;
+    padding-top: 50px;
 
 }
 
@@ -78,10 +76,156 @@
     font-size: 13px;
     letter-spacing: 0%;
     margin-bottom: 12px;
-    &:hover{
+
+    &:hover {
         color: #83BCDC;
     }
 }
-.header__item-element--active{
+
+.header__item-element--active {
     display: block;
+}
+
+// mobile-only controls, hidden on desktop
+.header__round-button,
+.header__contacts {
+    display: none;
+}
+
+.header__icon-close {
+    display: none;
+}
+
+.header__round-button--open {
+    .header__icon-open {
+        display: none;
+    }
+
+    .header__icon-close {
+        display: block;
+    }
+}
+
+@media (max-width: $tablet) {
+    .header {
+        padding: 32px 0;
+
+        &__item,
+        &__call {
+            margin-right: 16px;
+        }
+    }
+}
+
+@media (max-width: $burger) {
+    .header {
+        padding: 12px 0;
+        background-color: #fff;
+        box-shadow: 0px 0px 10px 0px #A7A7A740;
+        z-index: 10;
+
+        // dropdowns anchor here: .header also wraps the modal
+        &__container {
+            position: relative;
+        }
+
+        &__round-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 31px;
+            height: 31px;
+            border: 1px solid #56AEDB;
+            border-radius: 50%;
+            color: #56AEDB;
+        }
+
+        &__nav,
+        &__contacts {
+            display: none;
+            position: absolute;
+            top: calc(100% + 12px);
+            left: 0;
+            right: 0;
+            z-index: 10;
+            background-color: #fff;
+            box-shadow: 0px 10px 10px 0px #A7A7A740;
+        }
+
+        &__nav--open,
+        &__contacts--open {
+            display: flex;
+        }
+
+        &__nav {
+            flex-direction: column;
+        }
+
+        &__list {
+            width: 100%;
+            flex-direction: column;
+        }
+
+        &__item {
+            width: 100%;
+            margin-right: 0;
+            text-align: center;
+            border-bottom: 1px solid #F1F1F1;
+        }
+
+        &__item-link,
+        &__item-button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+        }
+
+        // contacts open from the mail button on mobile
+        &__item--contact,
+        &__nav &__call,
+        &__phone {
+            display: none;
+        }
+
+        &__item-element {
+            position: static;
+            min-width: 0;
+            box-shadow: none;
+        }
+
+        &__content {
+            padding: 0 15px 12px;
+        }
+
+        &__contacts {
+            flex-direction: column;
+            align-items: center;
+            padding: 24px 15px 32px;
+            text-align: center;
+        }
+
+        &__contacts-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        &__contacts-link {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        &__contacts-text {
+            font-size: 13px;
+            line-height: 20px;
+            margin: 12px 0 20px;
+            padding-top: 16px;
+            border-top: 1px solid #83BCDC;
+        }
+
+        &__contacts-call {
+            margin-right: 0;
+            padding: 12px 40px;
+        }
+    }
 }
