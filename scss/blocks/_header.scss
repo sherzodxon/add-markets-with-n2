@@ -106,7 +106,7 @@
     }
 }
 
-@media (max-width: $tablet) {
+@media only screen and (max-width: $tablet) {
     .header {
         padding: 32px 0;
 
@@ -117,7 +117,7 @@
     }
 }
 
-@media (max-width: $burger) {
+@media only screen and (max-width: $burger) {
     .header {
         padding: 12px 0;
         background-color: #fff;

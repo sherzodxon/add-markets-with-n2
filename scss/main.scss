@@ -1,7 +1,13 @@
-@import "normalize";
 @import "variables";
 @import "mixins";
 @import "fonts";
 @import "generals";
 
 @import "blocks/blocks";
+
+@import 'why-blocks/why';
+@import 'why-blocks/why-list';
+@import 'why-blocks/why-consultation';
+@import 'why-blocks/services';
+
+

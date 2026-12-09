@@ -67,3 +67,26 @@ modalForm.addEventListener("submit", function (event) {
   modalButton.disabled = true;
   modal.classList.add("modal--sent");
 })
+
+const advantageSlides = ["img/advantage__png.png", "img/advantage-two.png"];
+const advantageImg = document.getElementById("advantage-img");
+const advantageDots = document.querySelectorAll(".advantage__dot");
+let advantageIndex = 0;
+function showAdvantage(index) {
+  advantageIndex = (index + advantageSlides.length) % advantageSlides.length;
+  advantageImg.src = advantageSlides[advantageIndex];
+  advantageDots.forEach(function (dot, i) {
+    dot.classList.toggle("advantage__dot--active", i === advantageIndex);
+  })
+}
+document.getElementById("advantage-prev").addEventListener("click", function () {
+  showAdvantage(advantageIndex - 1);
+})
+document.getElementById("advantage-next").addEventListener("click", function () {
+  showAdvantage(advantageIndex + 1);
+})
+advantageDots.forEach(function (dot, i) {
+  dot.addEventListener("click", function () {
+    showAdvantage(i);
+  })
+})

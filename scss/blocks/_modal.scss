@@ -132,7 +132,7 @@
     }
 }
 
-@media (max-width: $mobile) {
+@media only screen and (max-width: $mobile) {
     .modal {
         &__body {
             padding: 20px 15px 30px;

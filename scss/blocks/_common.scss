@@ -1,0 +1,55 @@
+body {
+    overflow-x: hidden;
+}
+
+// orange gradient CTA used across sections
+.orange-button {
+    display: inline-block;
+    padding: 20px 55px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #FF9636 0%, #F3791C 100%);
+    box-shadow: 0 10px 25px rgba(243, 128, 32, 0.3);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px rgba(243, 128, 32, 0.4);
+    }
+}
+
+// decorative dot grid above titles
+.dots {
+    display: block;
+    width: 128px;
+    height: 48px;
+    background: radial-gradient(circle, #F68738 2px, transparent 2.5px) 0 0 / 16px 16px;
+
+    &--white {
+        background-image: radial-gradient(circle, #fff 2px, transparent 2.5px);
+        margin: 0 auto;
+    }
+}
+
+.wave {
+    display: block;
+    width: 100%;
+    height: 115px;
+}
+
+@media only screen and (max-width: $mobile) {
+    .orange-button {
+        width: 100%;
+        padding: 18px 20px;
+        border-radius: 10px;
+    }
+
+    .wave {
+        height: 60px;
+    }
+}
