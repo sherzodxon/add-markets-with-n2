@@ -1,0 +1,133 @@
+.footer {
+    background: linear-gradient(179.67deg, #4495CE 21.8%, #4495CE 70.64%);
+    color: #FFFFFF;
+    
+}
+
+.footer__titles {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding-top: 40px;
+    padding-bottom: 24px;
+}
+
+.footer__title {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0.8px;
+    color: #FFFFFF;
+    margin: 0;
+    
+}
+
+.footer__head {
+    position: relative;
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+.footer__head::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: 1190px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.footer__list {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer__item-title {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.8px;
+    color: #B5DFFF;
+}
+
+.footer__item-title:first-child {
+    margin-top: 0;
+}
+
+.footer__text {
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12px;
+    margin-top: 0;
+    margin-bottom: 6px;
+    line-height: 1.4;
+    color: #FFFFFF;
+}
+
+.footer__phone {
+    display: inline-block;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.social__icon {
+    color: #B5DFFF;
+    transition: 0, 3s ease;
+    cursor: pointer;
+}
+
+.footer__body {
+    width: 100%;
+    background-color: #2F6192;
+    padding: 20px 0;
+}
+
+.footer__body-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer__info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer__body-text {
+    color: #FFFFFF;
+    margin: 0;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 11px;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+}
+
+.footer__link {
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 8px 24px;
+    gap: 10px;
+}
